@@ -1,6 +1,6 @@
 ## MergeTreeData
 ---
-storage formate of a part (format_version >=1):
+storage format of a part (format_version >=1):
 * checksums.txt
 * columns.txt
 * primary.idx
