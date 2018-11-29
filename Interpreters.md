@@ -5,3 +5,8 @@ sources under the directory 'Interpreters'.
 Some common used ptr alias are defined at `ExpressionActions.h`, e.g. `BlockInputStreamPtr`, `DataTypePtr`
 
 
+* InterpreterSelectQuery
+
+executeImpl
+
+
