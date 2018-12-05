@@ -6,4 +6,4 @@ IBlockInputStream defines the actual data execution .
 
 
 * MergeTreeBlockInputStream
-low level stream to read from merge tree table data
+low level stream to read from merge tree table data， which depends on the MergeTreeReader to finish its job
