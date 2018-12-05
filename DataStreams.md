@@ -13,5 +13,8 @@ low level stream to read from merge tree table data， which depends on the `Mer
 * MergeTreeReadTask 
 
 ## MergeTreeReader
+`CompressedReadBufferFromFile`
+
+
 
 
