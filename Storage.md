@@ -6,7 +6,7 @@
   databse --> table --> StorageMergeTree --> MergeTreeData --> MergeTreeDataPart
 
   MergeTreeBlockInputStream   ---> (MergeTreeData,MergeTreeDataPart) ---> MergeTreeReader
-  MergeTreeBlockOutputStream  ---> (MergeTreeData,MergeTreeDataPart)
+  MergeTreeBlockOutputStream  ---> (MergeTreeData,MergeTreeDataPart) ---> MergeTreeDataWriter
 
  StorageMergeTree ---> BlockInputStreams
                    ---> BlockOutputStreamPtr
