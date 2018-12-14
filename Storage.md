@@ -3,10 +3,14 @@
 
 * core classes
 
+
   databse --> table --> StorageMergeTree --> MergeTreeData --> MergeTreeDataPart
 
+
   MergeTreeBlockInputStream   ---> (MergeTreeData,MergeTreeDataPart) ---> MergeTreeReader
+
   MergeTreeBlockOutputStream  ---> (MergeTreeData,MergeTreeDataPart) ---> MergeTreeDataWriter
+
 
  StorageMergeTree ---> BlockInputStreams
                    ---> BlockOutputStreamPtr
