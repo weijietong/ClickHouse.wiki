@@ -2,14 +2,14 @@
 * every storages must implement a read() method to return BlockInputStreams
 
 * core classes
-
+```
 
   databse --> table --> StorageMergeTree --> MergeTreeData --> MergeTreeDataPart
 
 
-  MergeTreeBlockInputStream   ---> (MergeTreeData,MergeTreeDataPart) ---> MergeTreeReader
+  MergeTreeBlockInputStream   ---> (MergeTreeData,MergeTreeDataPart) ---> MergeTreeReader  ----> MergeTreeReader::Stream ---> CompressedReadBufferFromFile
 
-  MergeTreeBlockOutputStream  ---> (MergeTreeData,MergeTreeDataPart) ---> MergeTreeDataWriter ---> MergedBlockOutputStream
+  MergeTreeBlockOutputStream  ---> (MergeTreeData,MergeTreeDataPart) ---> MergeTreeDataWriter ---> MergedBlockOutputStream ----> IMergedBlockOutputStream::ColumnStream
 
 
  StorageMergeTree ---> BlockInputStreams
@@ -17,3 +17,6 @@
                    ---> MergeTreeDataSelectExecutor
                    ---> MergeTreeDataWriter
                    ---> MergeTreeDataMergerMutator
+
+
+```
