@@ -9,7 +9,7 @@
 
   MergeTreeBlockInputStream   ---> (MergeTreeData,MergeTreeDataPart) ---> MergeTreeReader  ----> MergeTreeReader::Stream ---> CompressedReadBufferFromFile
 
-  MergeTreeBlockOutputStream  ---> (MergeTreeData,MergeTreeDataPart) ---> MergeTreeDataWriter ---> MergedBlockOutputStream ----> IMergedBlockOutputStream::ColumnStream
+  MergeTreeBlockOutputStream  ---> (MergeTreeData,MergeTreeDataPart) ---> MergeTreeDataWriter ---> MergedBlockOutputStream ----> IMergedBlockOutputStream::ColumnStream ---> WriteBufferFromFile
 
 
  StorageMergeTree ---> BlockInputStreams
