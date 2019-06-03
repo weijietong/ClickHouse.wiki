@@ -1,9 +1,9 @@
 
                       MergeTreeBaseSelectBlockInputStream 
-                                      |
-                                      |
-                                    /   \
-MergeTreeThreadSelectBlockInputStream   MergeTreeSelectBlockInputStream
+                                        |
+                                        |
+                                     /      \
+  MergeTreeThreadSelectBlockInputStream   MergeTreeSelectBlockInputStream
 
 
 
