@@ -3,11 +3,8 @@
                       MergeTreeBaseSelectBlockInputStream 
                                         |
                                         |
-                                     /      \
-   MergeTreeThreadSelectBlockInputStream   MergeTreeSelectBlockInputStream
-
-
-
+                                      /    \
+    MergeTreeThreadSelectBlockInputStream   MergeTreeSelectBlockInputStream
 
 ### path 1
 
