@@ -1,6 +1,6 @@
 ##  class digragam
 
-                      MergeTreeBaseSelectBlockInputStream 
+                      MergeTreeBaseSelectBlockInputStream ---->  MergeTreeReader
                                         |
                                         |
                                       /    \
