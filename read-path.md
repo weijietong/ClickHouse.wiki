@@ -1,9 +1,10 @@
+##  class digragam
 
                       MergeTreeBaseSelectBlockInputStream 
                                         |
                                         |
                                      /      \
-  MergeTreeThreadSelectBlockInputStream   MergeTreeSelectBlockInputStream
+   MergeTreeThreadSelectBlockInputStream   MergeTreeSelectBlockInputStream
 
 
 
