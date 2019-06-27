@@ -6,6 +6,9 @@
                                       /    \
     MergeTreeThreadSelectBlockInputStream   MergeTreeSelectBlockInputStream
 
+
+InterpreterSelectQuery.executeFetchColumns:1028行 --> storage.read
+
 ### path 1
 
 *  StorageMergeTree.read ==> MergeTreeDataSelectExecutor.read ==> MergeTreeSelectBlockInputStream
