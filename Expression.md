@@ -12,5 +12,6 @@ ExpressionAction结构体定义了各种表达式行为
 
   同时定义了存储执行各种表达式需要的属性及函数
 
+  ExressionAction 的入口函数是 void Expression::execute(Block & block, bool dry_run)
 
 * ExpressionA
