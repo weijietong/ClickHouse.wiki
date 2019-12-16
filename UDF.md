@@ -21,7 +21,7 @@ void executeImpl(Block & block, const ColumnNumbers & numbers, size_t result, si
 
 为了方便开发者实现聚合函数，只需要继承IAggregateFunctionDataHelper类即可;
 
-IAggregateFunction 源头调用，来自于InterpreterSelectQuery.cpp的executeAggregation, 通过ExpressionAnalyzer 分析得到聚合函数的参数描述，进而构造Aggregator 及对应的聚合blockStream (ParallelAggregatingBlockInputStream或AggregatingBlockInputStream)
+IAggregateFunction 源头调用，来自于InterpreterSelectQuery.cpp的executeAggregation, 通过ExpressionAnalyzer 分析(ExpressionAnalyzer::构造函数 ==> ExpressionAnalyzer::analyzeAggregation ==> ExpressionAnalyzer::getAggregates)得到聚合函数的参数描述，进而构造Aggregator 及对应的聚合blockStream (ParallelAggregatingBlockInputStream或AggregatingBlockInputStream)
 
 
 
